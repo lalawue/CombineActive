@@ -9,7 +9,7 @@
 Pod::Spec.new do |s|
   s.name             = 'CombineActive'
   s.version          = '0.1.20251002'
-  s.summary          = 'CombineActive — RxSwift-style APIs for Apple Combine'
+  s.summary          = 'RxSwift-style APIs for Apple Combine'
 
 # This description is used to generate tags and improve search results.
 #   * Think: What does it do? Why did you write it? What is the focus?
