@@ -23,6 +23,9 @@ public final class CxDisposeBag {
     deinit {
         debugPrint("\(self) deinit")
     }
+    
+    public init() {        
+    }
 }
 
 private var _DisposeBagKey = UInt8(0)

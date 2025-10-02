@@ -4,13 +4,24 @@ platform :ios, '13.0'
 
 target 'CombineActive_Example' do
   pod 'CombineActive', :path => '../'
+  pod 'PinLayout'
 
   target 'CombineActive_Tests' do
     inherit! :search_paths
 
     pod 'Quick', '~> 2.2.0'
-    pod 'Nimble', '~> 10.0.0'
     pod 'FBSnapshotTestCase' , '~> 2.1.4'
-    pod 'Nimble-Snapshots' , '~> 9.4.0'
+  end
+end
+
+post_install do |installer|
+  min_version = '13.0'
+
+  installer.generated_projects.each do |project|
+    project.targets.each do |target|
+      target.build_configurations.each do |config|
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = min_version
+      end
+    end
   end
 end
