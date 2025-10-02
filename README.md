@@ -22,7 +22,7 @@ pod 'CombineActive'
 
 ## Author
 
-bug-fixer-sz, kio_34@163.com
+lalawue, suchaaa@gmail.com
 
 ## License
 

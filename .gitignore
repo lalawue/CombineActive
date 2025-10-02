@@ -34,3 +34,7 @@ Carthage/Build
 # `pod install` in .travis.yml
 #
 # Pods/
+Example/Pods/
+Example/CombineActive.xcodeproj/
+!Example/CombineActive.xcodeproj/project.pbxproj
+Example/CombineActive.xcworkspace/
