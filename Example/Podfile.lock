@@ -28,7 +28,7 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  CombineActive: 553078944f1e1764c4a73cc8ed6549426885c76a
+  CombineActive: 7b2ad1e4ce374ee9c04d3c02636193e9a540c72f
   CombineExt: c4daa97ef75754d8ef319bd79edeef82652f3eea
   FBSnapshotTestCase: 094f9f314decbabe373b87cc339bea235a63e07a
   PinLayout: e2fceb4cbfdf49f3569fc242a7dfa0da4fb9aa06

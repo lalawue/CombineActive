@@ -2,8 +2,8 @@
 //  AppDelegate.swift
 //  CombineActive
 //
-//  Created by bug-fixer-sz on 10/02/2025.
-//  Copyright (c) 2025 bug-fixer-sz. All rights reserved.
+//  Created by lalawue on 2025/10/2.
+//  Copyright © 2025 CocoaPods. All rights reserved.
 //
 
 import UIKit
